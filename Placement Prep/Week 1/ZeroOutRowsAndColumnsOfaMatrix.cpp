@@ -4,6 +4,7 @@
 You are given an m x n integer matrix matrix.
 
 Whenever an element of the original matrix equals 0, every element of that element's row and
+
 every element of that element's column must become 0 .
 
 Apply this rule to the whole matrix and report the resulting matrix. The rule is decided entirely
